@@ -34,6 +34,23 @@
       "parentUuid": "493fdfcb_e1dc5d40",
       "revId": "2b41169d22f151924ba072b05ef8b50583234f90",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0844782b_e5ab52d5",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 3917
+      },
+      "writtenOn": "2026-12-07T23:55:07Z",
+      "side": 1,
+      "message": "I mean the p2p config we have in vendor tree is not read so we should drop it or move it to right place?",
+      "revId": "2b41169d22f151924ba072b05ef8b50583234f90",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }

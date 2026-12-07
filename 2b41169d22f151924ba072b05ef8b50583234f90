@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "493fdfcb_e1dc5d40",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 3917
+      },
+      "writtenOn": "2026-12-07T23:29:59Z",
+      "side": 1,
+      "message": "Maybe this should just be solved by moving the vendor p2p conf",
+      "revId": "2b41169d22f151924ba072b05ef8b50583234f90",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}

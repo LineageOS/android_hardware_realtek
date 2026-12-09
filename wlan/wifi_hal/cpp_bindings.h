@@ -211,6 +211,16 @@ public:
     }
 
     struct nlattr * attr_start(int attribute) {
+        /*
+         * The driver takes the vendor data as raw data, which cfg80211
+         * rejects when it is flagged as nested.
+         */
+        if (attribute == NL80211_ATTR_VENDOR_DATA) {
+            struct nlattr *start = (struct nlattr *)nlmsg_tail(nlmsg_hdr(mMsg));
+            if (nla_put(mMsg, attribute, 0, NULL) < 0)
+                return NULL;
+            return start;
+        }
         return nla_nest_start(mMsg, attribute);
     }
     void attr_end(struct nlattr *attr) {
